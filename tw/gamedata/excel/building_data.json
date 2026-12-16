@@ -15226,6 +15226,97 @@
                     ]
                 }
             ]
+        },
+        "char_1048_orchd2": {
+            "charId": "char_1048_orchd2",
+            "maxManpower": 8640000,
+            "buffChar": [
+                {
+                    "buffData": [
+                        {
+                            "buffId": "control_hire_spd_all[000]",
+                            "cond": {
+                                "phase": "PHASE_0",
+                                "level": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "buffData": [
+                        {
+                            "buffId": "trade_ord_spd&limit_tag[000]",
+                            "cond": {
+                                "phase": "PHASE_2",
+                                "level": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "char_1049_catap2": {
+            "charId": "char_1049_catap2",
+            "maxManpower": 8640000,
+            "buffChar": [
+                {
+                    "buffData": [
+                        {
+                            "buffId": "train_spd_doubleProf3[000]",
+                            "cond": {
+                                "phase": "PHASE_0",
+                                "level": 1
+                            }
+                        },
+                        {
+                            "buffId": "train_spd_doubleProf3[100]",
+                            "cond": {
+                                "phase": "PHASE_2",
+                                "level": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "buffData": [
+                        {
+                            "buffId": "trade_ord_spd[022]",
+                            "cond": {
+                                "phase": "PHASE_2",
+                                "level": 1
+                            }
+                        }
+                    ]
+                }
+            ]
+        },
+        "char_4215_buddy": {
+            "charId": "char_4215_buddy",
+            "maxManpower": 8640000,
+            "buffChar": [
+                {
+                    "buffData": [
+                        {
+                            "buffId": "dorm_rec_single&tag[000]",
+                            "cond": {
+                                "phase": "PHASE_0",
+                                "level": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "buffData": [
+                        {
+                            "buffId": "meet_spd_notOwned_P[000]",
+                            "cond": {
+                                "phase": "PHASE_0",
+                                "level": 30
+                            }
+                        }
+                    ]
+                }
+            ]
         }
     },
     "buffs": {
@@ -15510,6 +15601,21 @@
             "buffCategory": "FUNCTION",
             "roomType": "CONTROL",
             "description": "進駐控制中樞時，人力辦公室聯絡速度小於<@cc.vup>30%</>時（其中包含基礎聯絡速度5%），則聯絡速度額外<@cc.vup>+20%</>（該加成全局效果唯一，不受其它加成影響）",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": {}
+        },
+        "control_hire_spd_all[000]": {
+            "buffId": "control_hire_spd_all[000]",
+            "buffName": "辦公室年度人物",
+            "buffIcon": "control",
+            "skillIcon": "bskill_ctrl_orchd2",
+            "sortId": 1399,
+            "buffColor": "#005752",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "CONTROL",
+            "description": "進駐控制中樞時，人力辦公室聯絡速度<@cc.vup>+10%</>（同種效果取最高）",
             "efficiency": 0,
             "targetGroupSortId": 0,
             "targets": {}
@@ -19213,6 +19319,21 @@
             "targetGroupSortId": 0,
             "targets": {}
         },
+        "trade_ord_spd[022]": {
+            "buffId": "trade_ord_spd[022]",
+            "buffName": "氣氛組",
+            "buffIcon": "trading",
+            "skillIcon": "bskill_tra_spd3&catap2",
+            "sortId": 4903,
+            "buffColor": "#0075a9",
+            "textColor": "#ffffff",
+            "buffCategory": "OUTPUT",
+            "roomType": "TRADING",
+            "description": "進駐貿易站時，訂單獲取效率<@cc.vup>+35%</>",
+            "efficiency": 35,
+            "targetGroupSortId": 0,
+            "targets": {}
+        },
         "trade_ord_vodfox[000]": {
             "buffId": "trade_ord_vodfox[000]",
             "buffName": "低語",
@@ -20050,6 +20171,21 @@
             "roomType": "TRADING",
             "description": "進駐貿易站時，訂單獲取效率<@cc.vup>+5%</>，且訂單上限<@cc.vup>+2</>，同時每有1個<$cc.bd_felyne><@cc.rem>木天蓼</></>，則訂單獲取效率<@cc.vup>+3%</>",
             "efficiency": 5,
+            "targetGroupSortId": 0,
+            "targets": {}
+        },
+        "trade_ord_spd&limit_tag[000]": {
+            "buffId": "trade_ord_spd&limit_tag[000]",
+            "buffName": "隊長的自覺",
+            "buffIcon": "trading",
+            "skillIcon": "bskill_tra_orchd2",
+            "sortId": 4150,
+            "buffColor": "#0075a9",
+            "textColor": "#ffffff",
+            "buffCategory": "OUTPUT",
+            "roomType": "TRADING",
+            "description": "進駐貿易站時，訂單上限<@cc.vup>+3</>，且每有一個<$cc.tag.mh2><@cc.kw>泡影國狩獵小隊</></>幹員進駐貿易站，訂單獲得效率<@cc.vup>+20%</>",
+            "efficiency": 0,
             "targetGroupSortId": 0,
             "targets": {}
         },
@@ -22814,6 +22950,42 @@
                 "PIONEER"
             ]
         },
+        "train_spd_doubleProf3[000]": {
+            "buffId": "train_spd_doubleProf3[000]",
+            "buffName": "興之所至·α",
+            "buffIcon": "training",
+            "skillIcon": "bskill_train_mh2_guard&sniper1",
+            "sortId": 9901,
+            "buffColor": "#7d0022",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "TRAINING",
+            "description": "進駐訓練室協助位時，<@cc.kw>近衛</>與<@cc.kw>狙擊</>幹員的專精技能訓練速度<@cc.vup>+30%</>",
+            "efficiency": 30,
+            "targetGroupSortId": 2,
+            "targets": [
+                "WARRIOR",
+                "SNIPER"
+            ]
+        },
+        "train_spd_doubleProf3[100]": {
+            "buffId": "train_spd_doubleProf3[100]",
+            "buffName": "興之所至·β",
+            "buffIcon": "training",
+            "skillIcon": "bskill_train_mh2_guard&sniper2",
+            "sortId": 9901,
+            "buffColor": "#7d0022",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "TRAINING",
+            "description": "進駐訓練室協助位時，<@cc.kw>近衛</>與<@cc.kw>狙擊</>幹員的專精技能訓練速度<@cc.vup>+50%</>，心情每小時消耗<@cc.vdown>+1</>",
+            "efficiency": 50,
+            "targetGroupSortId": 2,
+            "targets": [
+                "WARRIOR",
+                "SNIPER"
+            ]
+        },
         "train_spd_reduceTime[000]": {
             "buffId": "train_spd_reduceTime[000]",
             "buffName": "精神鍛煉",
@@ -24510,6 +24682,21 @@
             "buffCategory": "RECOVERY",
             "roomType": "DORMITORY",
             "description": "進駐宿舍時，使該宿舍內心情未滿的某個幹員每小時恢復<@cc.vup>+0.55</>（同種效果取最高），如果目標是<@cc.kw>藍毒</>，則恢復效果額外<@cc.vup>+0.45</>",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": {}
+        },
+        "dorm_rec_single&tag[000]": {
+            "buffId": "dorm_rec_single&tag[000]",
+            "buffName": "狩獵好幫手",
+            "buffIcon": "dormitory",
+            "skillIcon": "bskill_dorm_buddy",
+            "sortId": 5214,
+            "buffColor": "#21cdcb",
+            "textColor": "#ffffff",
+            "buffCategory": "RECOVERY",
+            "roomType": "DORMITORY",
+            "description": "進駐宿舍時，使該宿舍內除自身以外心情未滿的某個幹員每小時恢復<@cc.vup>+0.55</>（同種效果取最高），如果目標是<$cc.tag.mh><@cc.kw>魔物獵人小隊</></>成員和<$cc.tag.mh2><@cc.kw>泡影國狩獵小隊</></>，則恢復效果額外<@cc.vup>+0.45</>",
             "efficiency": 0,
             "targetGroupSortId": 0,
             "targets": {}
@@ -26910,6 +27097,21 @@
             "buffCategory": "FUNCTION",
             "roomType": "MEETING",
             "description": "進駐會客室時，更容易獲得線索板上尚未擁有的線索",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": {}
+        },
+        "meet_spd_notOwned_P[000]": {
+            "buffId": "meet_spd_notOwned_P[000]",
+            "buffName": "隱密專家",
+            "buffIcon": "meeting",
+            "skillIcon": "bskill_meet_buddy",
+            "sortId": 6815,
+            "buffColor": "#dd653f",
+            "textColor": "#ffffff",
+            "buffCategory": "FUNCTION",
+            "roomType": "MEETING",
+            "description": "進駐會客室時，更容易獲得線索板上尚未擁有的線索，若<@cc.kw>焰狐龍梓蘭</>進駐控制中樞，則線索搜集速度提升<@cc.vup>10%</>",
             "efficiency": 0,
             "targetGroupSortId": 0,
             "targets": {}
@@ -100050,6 +100252,550 @@
                 "enableRoomType": 4112,
                 "quantity": 1
             },
+            "furni_Azuredream_hanger_01": {
+                "id": "furni_Azuredream_hanger_01",
+                "sortId": 2282,
+                "name": "“烈竹”燻烤架",
+                "iconId": "furni_Azuredream_hanger_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "CEILING",
+                "subType": "DECORATION_C",
+                "location": "CEILING",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_1",
+                "width": 3,
+                "depth": 3,
+                "height": 7,
+                "comfort": 155,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "由經過熔岩高溫定型的竹子搭成的穩固吊架，掛鉤上有時會懸掛著風乾的草藥與肉乾。\n獵人們享用美食的聚集點。出發前，獵人們總要圍坐於此，分享片刻的溫存。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_brazier_01": {
+                "id": "furni_Azuredream_brazier_01",
+                "sortId": 2283,
+                "name": "粗鐵火盆",
+                "iconId": "furni_Azuredream_brazier_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "COOKING",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_1",
+                "width": 2,
+                "depth": 2,
+                "height": 3,
+                "comfort": 140,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "房間中少有的鐵器，經過特殊的設計，保證其中燃燒的火不會輕易熄滅。\n即使是最熟練的獵人，也不敢輕視野外的長夜。這盆火是漫漫長夜中唯一令人心安的光亮。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_shelf_01": {
+                "id": "furni_Azuredream_shelf_01",
+                "sortId": 2284,
+                "name": "匠人的層板架",
+                "iconId": "furni_Azuredream_shelf_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "WALLDECO",
+                "subType": "SHELF",
+                "location": "WALL",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_2",
+                "width": 5,
+                "depth": 2,
+                "height": 3,
+                "comfort": 125,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "簡單的木板架，藉助木樁和粗麻繩固定於牆面，上面可以擺放各種東西。\n斑彌羅常隨手將自己的發明丟在這裡。為了能讓這個架子承載更多的東西，他不得不一次又一次地加固。某種程度上，這個架子變成了他靈感的結晶。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_cabinet_01": {
+                "id": "furni_Azuredream_cabinet_01",
+                "sortId": 2285,
+                "name": "狩獵祭備餐台",
+                "iconId": "furni_Azuredream_cabinet_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "STORAGE",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_2",
+                "width": 7,
+                "depth": 2,
+                "height": 5,
+                "comfort": 275,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "厚實的木櫃，檯下擺放著一些鍋具，檯面的繩架上則掛著鍋鏟和湯勺。\n人們在這裡烹調出一頓又一頓美食，將一個又一個獵人送上了征途。它見證了最樸素的祈願——吃飽，然後活著回來。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_ceilingLight_01": {
+                "id": "furni_Azuredream_ceilingLight_01",
+                "sortId": 2286,
+                "name": "“棲螢”木條巢籠",
+                "iconId": "furni_Azuredream_ceilingLight_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "CEILINGLAMP",
+                "subType": "NONE",
+                "location": "CEILING",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_2",
+                "width": 11,
+                "depth": 4,
+                "height": 3,
+                "comfort": 235,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "由細小木條搭建而成的燈，透過縫隙散發出呼吸般起伏著的柔和光芒。\n實際上是螢蟲的巢穴。人們在裡面塗上特製的樹脂吸引螢蟲住在其中，入夜之後，螢蟲的光芒就會成為光源。牠們是泡影國與自然相處的最好註腳。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_table_01": {
+                "id": "furni_Azuredream_table_01",
+                "sortId": 2287,
+                "name": "團聚之桌",
+                "iconId": "furni_Azuredream_table_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "TABLE",
+                "subType": "NONE",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_1",
+                "width": 6,
+                "depth": 5,
+                "height": 3,
+                "comfort": 340,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "寬大的六角形木桌，十分耐用，上面可以擺放各種小東西。\n無論是制定戰術、研究狩獵目標，還是慶祝狩獵歸來的宴席，都是在這張桌子上進行的。它是獵人們一天的起點，也是他們一天的歸宿。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_carpet_01": {
+                "id": "furni_Azuredream_carpet_01",
+                "sortId": 2288,
+                "name": "圖騰織毯",
+                "iconId": "furni_Azuredream_carpet_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "CARPET",
+                "subType": "NONE",
+                "location": "CARPET",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_2",
+                "width": 11,
+                "depth": 7,
+                "height": 1,
+                "comfort": 145,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "分別編有暗紅色和天藍色波浪紋樣的地毯，彷彿模仿了熔岩流動的軌跡和冰晶的形狀，觸感粗糙而溫暖。\n泡影國的織工們習慣將對自然的敬畏編入織物。這紅色與藍色的紋路既是雪山下奔湧的地脈和山上的冰雪，也是流淌在獵人血脈中的激情與冷靜。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_pillar_01": {
+                "id": "furni_Azuredream_pillar_01",
+                "sortId": 2289,
+                "name": "“幽徑”隔屏",
+                "iconId": "furni_Azuredream_pillar_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "PARTITION",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_4",
+                "width": 3,
+                "depth": 4,
+                "height": 9,
+                "comfort": 315,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "用來隔開房間的擺飾。樹枝上掛著各式各樣的裝飾品，為房間增添了幾分雅致。\n既不完全隔絕視線，又能劃分空間的巧妙設計。就像那個遙遠的國度一樣，夢與真實之間，往往也只有這一線之隔。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_leafWall_01": {
+                "id": "furni_Azuredream_leafWall_01",
+                "sortId": 2290,
+                "name": "祈風竹編掛飾",
+                "iconId": "furni_Azuredream_leafWall_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "WALLDECO",
+                "subType": "ORTHER_WD",
+                "location": "WALL",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_3",
+                "width": 3,
+                "depth": 1,
+                "height": 3,
+                "comfort": 85,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "以嫩竹和寬大樹葉編織而成的花形牆飾，中間的圖案據說家家戶戶都不一樣。\n泡影國平民懸掛於家中的“護身符”。人們相信這種掛飾能抵禦“詛咒”，保佑家中的獵人在狩獵中平安無事。",
+                "obtainApproach": "傢俱商店限時購買",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_bed_01": {
+                "id": "furni_Azuredream_bed_01",
+                "sortId": 2291,
+                "name": "隱士的臥榻",
+                "iconId": "furni_Azuredream_bed_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "BEDDING",
+                "subType": "NONE",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_3",
+                "width": 9,
+                "depth": 4,
+                "height": 6,
+                "comfort": 530,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "具有遮陽頂的木製架子床，鋪著一條洗得泛白的獸皮毯，看起來厚實而溫暖，透著股好聞的日曬味。\n在那漫長的十年裡，年幼的國主曾無數次在這樣的床上醒來。只有在夢中，她才能卸下巫女的重擔，做一個普通的女孩。",
+                "obtainApproach": "傢俱商店限時購買",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_chair_01": {
+                "id": "furni_Azuredream_chair_01",
+                "sortId": 2292,
+                "name": "沉默的木椅",
+                "iconId": "furni_Azuredream_chair_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "SEATING",
+                "subType": "CHAIR",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_1",
+                "width": 3,
+                "depth": 3,
+                "height": 4,
+                "comfort": 190,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "一把用料講究的椅子，椅背上有一塊獸皮，但並不可靠，偶爾會有獵人因為情緒激動後仰摔倒。\n月見夜將軍時常會坐在這裡，透過窗戶凝視遠處的竹林與雪山，他在理智與情感的撕扯中，默默守護那個秘密。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_crate_01": {
+                "id": "furni_Azuredream_crate_01",
+                "sortId": 2293,
+                "name": "獵人的百寶箱",
+                "iconId": "furni_Azuredream_crate_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "CABINET",
+                "subType": "NONE",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_3",
+                "width": 3,
+                "depth": 2,
+                "height": 4,
+                "comfort": 155,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "一個塞滿了雜物的木箱，從各種工具到不知名的礦石樣本應有盡有，甚至還塞了一些用舊的武器。\n不知為何，它的容量比看起來要大得多，還能透過改造變得更大。斑彌羅對此洋洋自得，但政宗私下透露，這是他教給斑彌羅的。",
+                "obtainApproach": "傢俱商店限時購買",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_column_01": {
+                "id": "furni_Azuredream_column_01",
+                "sortId": 2294,
+                "name": "棲羽彎木柱",
+                "iconId": "furni_Azuredream_column_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "COLUMN",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_4",
+                "width": 6,
+                "depth": 3,
+                "height": 10,
+                "comfort": 445,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "一根自然彎曲的粗壯原木，側面裝著一個小巧的羽獸巢，用來供負責傳遞軍情的信使落腳。\n在通訊落後的泡影國，小小的信使成了連接防線與都城的命脈。這根木柱見證了無數“急訊”與“捷報”的起落。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_furStand_01": {
+                "id": "furni_Azuredream_furStand_01",
+                "sortId": 2295,
+                "name": "獸皮風乾架",
+                "iconId": "furni_Azuredream_furStand_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "ORTHER_D",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_3",
+                "width": 2,
+                "depth": 4,
+                "height": 8,
+                "comfort": 260,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "張掛著整張野獸毛皮的木架，經過特殊工藝處理，毛皮呈現出堅韌的質感，散發著淡淡的油脂香氣。\n每一張完整的毛皮都代表著一次成功的狩獵。而這些毛皮都將化作新裝備的一部分，庇護著獵人，生生不息。",
+                "obtainApproach": "傢俱商店限時購買",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_basket_01": {
+                "id": "furni_Azuredream_basket_01",
+                "sortId": 2296,
+                "name": "幽光燈架",
+                "iconId": "furni_Azuredream_basket_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "FLOORLAMP",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_4",
+                "width": 2,
+                "depth": 2,
+                "height": 5,
+                "comfort": 175,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "編織精巧的竹筐中立著一根竹枝，上面掛著從地下河採集來的、透過玻璃罩散發微光的螢蟲。\n這種在黑暗中頑強生長的微小生命，正如一度陷入絕境的獵人們，在綻放著希望的光芒。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_wallpaper_01": {
+                "id": "furni_Azuredream_wallpaper_01",
+                "sortId": 2297,
+                "name": "“聽濤”",
+                "iconId": "furni_Azuredream_wallpaper_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "WALLPAPER",
+                "subType": "NONE",
+                "location": "NONE",
+                "category": "WALL",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_4",
+                "width": 34,
+                "depth": 1,
+                "height": 10,
+                "comfort": 240,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "展現泡影國竹林景象的全景螢幕。透過螢幕能看到搖曳的竹林，聽到風吹竹葉發出的聲響。\n在那如潮水般的濤聲中，休憩的人或許會有些恍惚，感覺自己踏入了一個遙遠的國度。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
+            "furni_Azuredream_floor_01": {
+                "id": "furni_Azuredream_floor_01",
+                "sortId": 2298,
+                "name": "“集會”",
+                "iconId": "furni_Azuredream_floor_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "FLOOR",
+                "subType": "NONE",
+                "location": "NONE",
+                "category": "FLOOR",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "furni_set_Azuredream",
+                "groupId": "furni_set_Azuredream_4",
+                "width": 34,
+                "depth": 10,
+                "height": 1,
+                "comfort": 240,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "由巨大的灰色石板鋪設而成的地面，踩上去會有沉悶的迴響。\n它見證過滿載而歸的歡笑，也承受過擔架落地的沉重。這片堅硬的地面，始終沉默地支撐著每一位過客，無論去留。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 1
+            },
             "furni_oct1st_deckChair_01": {
                 "id": "furni_oct1st_deckChair_01",
                 "sortId": 9998,
@@ -104072,6 +104818,38 @@
                 "comfort": 120,
                 "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
                 "description": "參考阿米婭和佩麗卡的形象製作的可愛擺飾，兔兔們在這一刻進行了歷史性的會面。\n為朝著明日的旅程，送上跨越時空的慶賀，每個人都因新的故事而歡欣鼓舞。",
+                "obtainApproach": "活動獲得",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4112,
+                "quantity": 0
+            },
+            "furni_act71d0_grill_01": {
+                "id": "furni_act71d0_grill_01",
+                "sortId": 10261,
+                "name": "烤肉組合",
+                "iconId": "furni_act71d0_grill_01",
+                "interactType": "NONE",
+                "musicId": "",
+                "type": "DECORATION",
+                "subType": "CATERING",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": true,
+                "rarity": 2,
+                "themeId": "",
+                "groupId": "",
+                "width": 6,
+                "depth": 4,
+                "height": 4,
+                "comfort": 120,
+                "usage": "能夠用來裝扮宿舍與活動室，提高對應房間的氛圍",
+                "description": "樸素的烤肉組合。普通的營火，簡易的木製烤肉架，隨處可見的刀具，最好吃的烤肉。\n“你烤得非常好！”",
                 "obtainApproach": "活動獲得",
                 "processedProductId": "3401",
                 "processedProductCount": 0,
@@ -132521,6 +133299,143 @@
                     "furni_rabbitCinema_floor_01"
                 ]
             },
+            "furni_set_Azuredream": {
+                "id": "furni_set_Azuredream",
+                "enableRoomType": 4112,
+                "sortId": 129,
+                "name": "泡影國起居室",
+                "themeType": "LINKAGE",
+                "desc": "根據梓蘭的回憶重現的泡影國民居。在那個國家，人們行天之諭，狩地之獸，而他們的國主，完成了一次又一次的“試煉”，狩獵了一頭又一頭的“異獸”，將國家傳承了下來。在那裡，狩獵不只是一種生活方式，更是一種信仰。",
+                "quickSetup": [
+                    {
+                        "furnitureId": "furni_Azuredream_hanger_01",
+                        "pos0": 1,
+                        "pos1": 3,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_brazier_01",
+                        "pos0": 2,
+                        "pos1": 4,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_shelf_01",
+                        "pos0": 0,
+                        "pos1": 6,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_cabinet_01",
+                        "pos0": 1,
+                        "pos1": 0,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_ceilingLight_01",
+                        "pos0": 6,
+                        "pos1": 4,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_table_01",
+                        "pos0": 7,
+                        "pos1": 4,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_carpet_01",
+                        "pos0": 5,
+                        "pos1": 2,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_pillar_01",
+                        "pos0": 16,
+                        "pos1": 0,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_leafWall_01",
+                        "pos0": 19,
+                        "pos1": 6,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_bed_01",
+                        "pos0": 19,
+                        "pos1": 0,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_chair_01",
+                        "pos0": 13,
+                        "pos1": 4,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_crate_01",
+                        "pos0": 29,
+                        "pos1": 1,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_column_01",
+                        "pos0": 22,
+                        "pos1": 6,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_furStand_01",
+                        "pos0": 32,
+                        "pos1": 0,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_basket_01",
+                        "pos0": 32,
+                        "pos1": 4,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_wallpaper_01",
+                        "pos0": 0,
+                        "pos1": 0,
+                        "dir": 0
+                    },
+                    {
+                        "furnitureId": "furni_Azuredream_floor_01",
+                        "pos0": 0,
+                        "pos1": 10,
+                        "dir": 0
+                    }
+                ],
+                "groups": [
+                    "furni_set_Azuredream_1",
+                    "furni_set_Azuredream_2",
+                    "furni_set_Azuredream_3",
+                    "furni_set_Azuredream_4"
+                ],
+                "furnitures": [
+                    "furni_Azuredream_hanger_01",
+                    "furni_Azuredream_brazier_01",
+                    "furni_Azuredream_shelf_01",
+                    "furni_Azuredream_cabinet_01",
+                    "furni_Azuredream_ceilingLight_01",
+                    "furni_Azuredream_table_01",
+                    "furni_Azuredream_carpet_01",
+                    "furni_Azuredream_pillar_01",
+                    "furni_Azuredream_leafWall_01",
+                    "furni_Azuredream_bed_01",
+                    "furni_Azuredream_chair_01",
+                    "furni_Azuredream_crate_01",
+                    "furni_Azuredream_column_01",
+                    "furni_Azuredream_furStand_01",
+                    "furni_Azuredream_basket_01",
+                    "furni_Azuredream_wallpaper_01",
+                    "furni_Azuredream_floor_01"
+                ]
+            },
             "furniM_set_basicRoom": {
                 "id": "furniM_set_basicRoom",
                 "enableRoomType": 32,
@@ -140558,6 +141473,63 @@
                     "furni_rabbitCinema_ceilinglamp_02",
                     "furni_rabbitCinema_plant_01",
                     "furni_rabbitCinema_ceilinglamp_03"
+                ]
+            },
+            "furni_set_Azuredream_1": {
+                "id": "furni_set_Azuredream_1",
+                "sortId": 1,
+                "name": "集會祝捷",
+                "themeId": "furni_set_Azuredream",
+                "comfort": 190,
+                "count": 4,
+                "furniture": [
+                    "furni_Azuredream_hanger_01",
+                    "furni_Azuredream_brazier_01",
+                    "furni_Azuredream_table_01",
+                    "furni_Azuredream_chair_01"
+                ]
+            },
+            "furni_set_Azuredream_2": {
+                "id": "furni_set_Azuredream_2",
+                "sortId": 2,
+                "name": "山林溫存",
+                "themeId": "furni_set_Azuredream",
+                "comfort": 180,
+                "count": 4,
+                "furniture": [
+                    "furni_Azuredream_shelf_01",
+                    "furni_Azuredream_cabinet_01",
+                    "furni_Azuredream_ceilingLight_01",
+                    "furni_Azuredream_carpet_01"
+                ]
+            },
+            "furni_set_Azuredream_3": {
+                "id": "furni_set_Azuredream_3",
+                "sortId": 3,
+                "name": "翠竹夢鄉",
+                "themeId": "furni_set_Azuredream",
+                "comfort": 250,
+                "count": 4,
+                "furniture": [
+                    "furni_Azuredream_leafWall_01",
+                    "furni_Azuredream_bed_01",
+                    "furni_Azuredream_crate_01",
+                    "furni_Azuredream_furStand_01"
+                ]
+            },
+            "furni_set_Azuredream_4": {
+                "id": "furni_set_Azuredream_4",
+                "sortId": 4,
+                "name": "泡影營造",
+                "themeId": "furni_set_Azuredream",
+                "comfort": 330,
+                "count": 5,
+                "furniture": [
+                    "furni_Azuredream_pillar_01",
+                    "furni_Azuredream_column_01",
+                    "furni_Azuredream_basket_01",
+                    "furni_Azuredream_wallpaper_01",
+                    "furni_Azuredream_floor_01"
                 ]
             }
         },
@@ -149267,6 +150239,19 @@
                 "unlockType": "MainBG",
                 "unlockParams": [
                     "bg_sandboxv3_1"
+                ]
+            },
+            "bgm_bg_hunter": {
+                "bgmId": "bgm_bg_hunter",
+                "bgmSortId": 32,
+                "bgmStartTime": 1797321600,
+                "bgmName": "結營-雲卷之日",
+                "gameMusicId": "music_bg_hunter",
+                "obtainApproach": "[採購中心]中購買結營出獵組合包獲得",
+                "bgmDescUnlocked": "背景附贈音樂",
+                "unlockType": "MainBG",
+                "unlockParams": [
+                    "bg_hunter_1"
                 ]
             },
             "bgm_bg_little_pony": {
