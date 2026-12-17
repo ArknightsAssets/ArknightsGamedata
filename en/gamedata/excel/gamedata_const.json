@@ -877,7 +877,7 @@
     "reMax": 100.0,
     "diamondToShdRate": 180,
     "requestSameFriendCD": 14400,
-    "baseMaxFriendNum": 90,
+    "baseMaxFriendNum": 115,
     "maxStarFriendNum": 5,
     "maxSquadAssistDisplayNum": 9,
     "friendStarEditTrackTs": 1770724800,
@@ -978,6 +978,8 @@
         "ro4.get": "<color=#28bfe5>{0}</color>",
         "ro5.lose": "<color=#FF6E6E>{0}</color>",
         "ro5.get": "<color=#28bfe5>{0}</color>",
+        "ro6.get": "<color=#38d0d4>{0}</color>",
+        "ro6.lose": "<color=#d13464>{0}</color>",
         "rc.title": "<color=#FFFFFF>{0}</color>",
         "rc.subtitle": "<color=#FFC90E>{0}</color>",
         "rc.em": "<color=#FF7F27>{0}</color>",
@@ -1073,6 +1075,7 @@
         "lv.pycitem": "<color=#D14631>{0}</color>",
         "lv.pyctx": "<color=#1B1B1B>{0}</color>",
         "lv.pycfs": "<color=#D14631>{0}</color>",
+        "arkodcact53side.lv": "<color=#2FA29B>{0}</color>",
         "vc.text": "<color=#898989>{0}</color>",
         "vc.endtime": "<color=#ff0327>{0}</color>",
         "firework.animal": "<color=#0098dc>{0}</color>",
@@ -1294,7 +1297,7 @@
         "ba.dt.element": {
             "termId": "ba.dt.element",
             "termName": "Elemental Injury",
-            "description": "Includes <$ba.dt.neural>Nervous Impairment</>, <$ba.dt.erosion>Corrosion</>, <$ba.dt.burning>Burn</>, and <$ba.dt.apoptosis>Necrosis</>"
+            "description": "Includes <$ba.dt.neural>Nervous Impairment</>, <$ba.dt.erosion>Corrosion</>, <$ba.dt.burning>Burn</>, <$ba.dt.apoptosis>Necrosis</>, and <$ba.dt.rampage>Mania</>"
         },
         "ba.overdrive": {
             "termId": "ba.overdrive",
@@ -1485,6 +1488,11 @@
             "termId": "ba.magicarcane",
             "termName": "Arts Amplification",
             "description": "Amplifies all Arts damage dealt (only the strongest effect of this type applies)"
+        },
+        "ba.triggereffect": {
+            "termId": "ba.triggereffect",
+            "termName": "Trigger Effect",
+            "description": "Places a one-time debuff/buff effect on enemy/allied units; said effect only triggers under specific conditions"
         },
         "cc.bd_A_1": {
             "termId": "cc.bd_A_1",
@@ -1714,7 +1722,7 @@
         "cc.g.elite": {
             "termId": "cc.g.elite",
             "termName": "Elite Operator",
-            "description": "Includes the following Operators:\nRosmontis, Blaze, Logos, Blaze the Igniting Spark, Raidian, Mantra"
+            "description": "Includes the following Operators:\nRosmontis, Blaze, Logos, Blaze the Igniting Spark, Raidian, Mantra, Mechanist"
         },
         "cc.c.abyssal2_1": {
             "termId": "cc.c.abyssal2_1",
@@ -1893,13 +1901,13 @@
         }
     },
     "storyReviewUnlockItemLackTip": "Insufficient Information Fragments. Acquire more from the Purchase Certificates Store or the Event Store.",
-    "dataVersion": "52.12.0",
-    "resPrefVersion": "74d0d0",
+    "dataVersion": "53.0.0",
+    "resPrefVersion": "75d0d0",
     "announceWebBusType": "ak_announcement",
     "videoPlayerWebBusType": "ak_video_player",
     "gachaLogBusType": "ak_gacha_log",
     "defaultMinMultipleBattleTimes": 1,
-    "defaultMaxMultipleBattleTimes": 6,
+    "defaultMaxMultipleBattleTimes": 10,
     "multipleActionOpen": true,
     "subProfessionDamageTypePairs": {
         "notchar1": "NONE",
@@ -1976,7 +1984,8 @@
         "counsellor": "PHYSICAL",
         "mercenary": "PHYSICAL",
         "skybreaker": "PHYSICAL",
-        "watchman": "HEAL"
+        "watchman": "HEAL",
+        "supportiveranger": "PHYSICAL"
     },
     "classicProtectChar": [
         "char_252_bibeak",

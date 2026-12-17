@@ -1,0 +1,739 @@
+[HEADER(key="title_test", is_skippable=true, fit_mode="BLACK_MASK")]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=0, block=true)]
+[stopmusic]
+[Dialog]
+[Background(image="bg_black",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[delay(time=0.5)]
+[PlaySound(key="$d_gen_transmissionget", volume=1)]
+[delay(time=1)]
+[name="Former Aide"]That's the situation, Colonel.
+[name="Former Aide"]The plantation was burned to the ground. No one knows who set the fire. One of the guards? An agent planted by the warlords? Or a discarded cigarette from one of the Columbians? We'll never know.
+[name="Former Aide"]No one cared about his corpse. Anybody worth mentioning was busy fighting over the plates in the north.
+[name="Former Aide"]...A warrant? Well, it's true that there are people calling for your head, but none of the ones calling the shots.
+[name="Former Aide"]Janco was planning to sell them out to the Coalition government. If anything, they're grateful to you for dealing with the problem.
+[name="Former Aide"]...I'm not complaining, Colonel. I'm just...
+[name="Former Aide"](Long silence)
+[name="Former Aide"]Let's go our separate ways after this call, ma'am. He didn't deserve the title 'General', but he was right about one thing... 'The Bolívar you're seeking is not here.'
+[name="Former Aide"]But <i>my</i> Bolívar is here.
+[Dialog]
+[PlaySound(key="$transmission", volume=1)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_wilderness_y",screenadapt="coverall")]
+[Delay(time=2)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_grass", volume=1)]
+[charslot(slot="m",name="avg_npc_602_1#1$1",afrom=0, ato=1,duration=1)]
+[Delay(time=1.1)]
+A gray-brown beckbeast dashes out from the grass, looking up at the stranger with a suspicious gaze.
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]A beckbeast? Here?
+[charslot]
+[name="???"]Boli? Boli! Come back!
+[Dialog]
+[PlaySound(key="$rungeneral", volume=1,channel="1")]
+[charslot(slot="m",name="avg_npc_1254_1#1$1",afrom=0, ato=1,duration=1.5)]
+[stopsound(channel="1",fadetime=1.5)]
+[delay(time=2)]
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"](Wary)
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]A living soul? In wild hills like these?
+[name="Mountain Folk"]Are you a refugee too? Did war break out in the west again?
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"](...Refugee?)
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]They just won't give it a break, will they? Who's got the upper hand this time?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]Sorry, señor, I haven't paid attention to the war in a long time.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]Is that so? I think you'd look good in a uniform.
+[charslot(slot="m",name="char_130_doberm_ex#2",focus="m")]
+[name="Dobermann"]...Is there anywhere around here I can rest?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]Rest, huh...
+[charslot]
+The beckbeast's fur is wet with muddy water, but the old man does not seem to mind. He holds his little Boli in his arms as one would cradle an infant.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]Go south past this swamp, and you'll see a monastery.
+[charslot]
+Dobermann looks up and sees a faint gray silhouette in the distance, amidst the damp fog.
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]That gray building? I—
+[charslot]
+She turns around. The old man has already disappeared.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Delay(time=2)]
+[Background(image="bg_courtyard",screenadapt="coverall")]
+[playMusic(key="$calm_loop", volume=0.6)]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_open_door", volume=1)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+The old door creaks as it opens.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="char_130_doberm_ex#1",afrom=0, ato=1,duration=1.5,focus="m")]
+[Delay(time=2)]
+[name="Dobermann"]Hello? Anybody home?
+[charslot]
+[Dialog]
+[curtain(direction = 0,fillfrom = 0.01,fillto = 0.2,fadetime=1)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.2,fadetime=1)]
+[Background(image="bg_courtyard",xScale=1.3, yScale=1.3, fadetime=1,screenadapt="coverall")]
+[backgroundTween(xFrom = 120, xTo = -120, duration=40, block=false)]
+[curtain(direction = 4,fillfrom = 0.01,fillto = 0.2,fadetime=1)]
+[Delay(time=1.5)]
+Unlike the untouched nature of the valley, the monastery clearly retains traces of human activity.
+But it seems to have been abandoned for a long time. The stone steps are shattered, the corridors broken, and the window frames empty, like blind eyes.
+[name="Dobermann"]These are...?
+Strangely, there are thousands of gray-white statues standing silently among the dark green weeds, about half the height of a person.
+[name="Dobermann"](Not the standard Iberian style. What are these statues?)
+The statues are cold and unyielding to the touch. Each and every one is unique, but they are all wearing ordinary Bolívarian civilian clothing.
+[Dialog]
+[curtain(direction = 0,fillfrom = 0.2,fillto = 0.01,fadetime=1)]
+[Background(image="bg_courtyard",screenadapt="coverall", fadetime=1)]
+[curtain(direction = 4,fillfrom = 0.2,fillto = 0.01,fadetime=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Delay(time=1)]
+[name="???"]A living soul? In wild hills like these?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]Who's there?!
+[charslot]
+She turns around with a start—
+[Dialog]
+[charslot(slot="m",name="avg_npc_1254_1#1$1",afrom=0, ato=1,duration=1.5,focus="m")]
+[Delay(time=2)]
+[charslot]
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]You?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+It is the old man who pointed the way for her in the valley just now.
+[name="Humble Old Man"]Have we met?
+The old man frowns, as though searching for a memory that might have existed.
+[name="Humble Old Man"]No, we've never met. The miasma in these mountains must have gotten to you, stranger.
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"](Is he holding... a hammer and an axe?)
+[name="Dobermann"](Backs off warily)
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Humble Old Man"]Oh, are you afraid of these?
+[charslot]
+[PlaySound(key="$d_avg_metalroll", volume=1)]
+The old man casually puts his tools down.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Humble Old Man"]You're the first visitor this place has had in a long time. Have a seat. Would you like a cup of water?
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]Thank you, señor, but there's something I would like to clear up first—are you a cleric here?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Humble Old Man"]A cleric? Hahaha! Look at these statues. What am I supposed to believe in?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]...I don't understand. What do the statues have to do with this?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Custodian"]Don't overthink it. I'm just a doorman, like my father and his father before him, all sworn to guard this place in exchange for a roof over our heads. As for the statues...
+He pauses, glancing over the gray-white forest of stone.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Custodian"]They are the people who left these mountains.
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_courtyard",screenadapt="coverall")]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1")]
+[charslot(slot="r",name="char_130_doberm_ex#1")]
+[Blocker(a=0, r=0, g=0, b=0, style = "slider", inverse = true, fadetime=2, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]My ancestors sculpted this one, of the first young man to ever leave this place. He joined the army, made a fortune, and moved to Iberia, never to return.
+[name="Custodian"]This one's from my father's generation. Beautiful, isn't she? The brightest flower that ever bloomed in these parts. She left with a passing soldier and never came back.
+[name="Custodian"]This is one of mine. The kid had wanted to be an explorer since he was little. Fifteen years ago, when the rivers flooded during a heavy rain, he sailed away with the current on a huge leaf.
+[name="Custodian"]And this one... this was a tough one. It took me over four years.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]Are they all just ordinary people who left the mountains?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Yeah. Is there a problem? You don't like how they look?
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]No, they're beautiful. I'm just surprised that you and your ancestors would sculpt statues of so many ordinary people.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Now <i>you're</i> the one not making any sense. Who should I sculpt then, if not them?
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]I thought statues were only made for great people, like the legendary heroes of Minos, or the Lateran and Iberian saints.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]'Great people', huh... Who gets to say who's 'great'? And who are these 'great people' to you?
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]......
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Can't answer?
+[charslot]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+The old man bends down, picks up the hammer, and places it in Dobermann's hand.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="r")]
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]Why are you giving me this?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]If you're not in a hurry, then stay here for a while and satisfy an old man's curiosity.
+[name="Custodian"]You've got the hammer, so show me your idea of a great person.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_courtyard",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$loneliness_intro", key="$loneliness_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]Not this.
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]Not this either!
+[Dialog]
+[charslot]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="l")]
+[name="Custodian"]Look... I know I was the one who suggested you stay and find your answer, but at least think about it <i>before</i> you start hammering away. How many stones have you wasted already?
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]Sorry. My fault.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]What were those last ones that you tried to sculpt?
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]......
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Is it that hard to talk about?
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]They were generals I once followed.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]They belonged to opposite factions, but each was an exceptional soldier. And one of them, by the name of Janco... was once a great man.
+[name="Dobermann"]He led our forces to cross the Rio Interior. We were one step away from La Unidad... from achieving our ideal Bolívar.
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="r")]
+[name="Dobermann"]But in the end, he chose to compromise. He should never have tried to send the soldiers who followed him back to the plantations they hated so much.
+[name="Dobermann"]Ultimately, he betrayed us. Because of threats and bribes from the Columbians. Because of internal conflicts among the Bolívarians. Every general has ultimately chosen betrayal.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]A lot of people did in Bolívar.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]A traitor can never be a great person.
+[Dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="Which is why I can't be one either.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_courtyard",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="l")]
+[name="Custodian"]Have you thought about what you're going to sculpt this time?
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]A little. If there's no one recent, I'll look for one in the distant past.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]An explorer, maybe? Or a conqueror?
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]The first explorer and the first conquistador.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]The Iberian Francisco de León, the first to set foot on this soil?
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]Yeah.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Do you know what he looked like?
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]No, but there must have been statues of him at some point in Bolívarian history, even if they've since been destroyed by war.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Who destroyed his statues? The Iberians? The Leithanians? The Columbians? Or these 'True Bolívarians' you always speak of?
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="r")]
+[name="Dobermann"]...I don't know.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Maybe you should look to Iberia, then. There might still be books about him and images of him.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]......
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]But—
+[name="Custodian"]Isn't it a little strange to revere an Iberian as a hero of Bolívar?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="n")]
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+Her hammer-holding hand freezes in mid-air.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]No need to look so surprised. I was just asking a little question.
+[name="Custodian"]You told me a great person should be a hero who keeps their word and unites Bolívar. In that case, <i>El Conquistador</i> Francisco de León would be one of the first to be ruled out.
+[name="Custodian"]A colonizer from Iberia... When he set foot on Bolívarian soil, what he had on his mind was gold, glory, and treasure, not the future of Bolívar.
+[name="Custodian"]So what makes his deeds any different from those of the people who came after? He was simply a few centuries early.
+[name="Custodian"]Can you really call a gambler who fled from Iberia the first Bolívarian? Can you call him a hero?
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="r")]
+[name="Dobermann"](Silence)
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="n")]
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="n")]
+If not even Francisco de León was a Bolívarian, then who is?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Then there's the autonomous region era. Forty rulers over the span of a century, with an average reign of less than three years. Would you call any of <i>them</i> great people?
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",afrom=1, ato=0,duration=1.5,focus="l")]
+[delay(time=2)]
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+Dobermann does not answer, clutching the hammer in silence.
+[Dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="It is not that you cannot find a great person.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="You are just unwilling to admit that there has never been a perfect, flawless 'great person' in the history of this land.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_courtyard",screenadapt="coverall")]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_open_door", volume=1)]
+[playMusic(key="$calm_loop", volume=0.6)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+The sound was not made by her hammer. Dobermann pushes the door open and sees the custodian standing before a statue.
+This is a new statue, not yet fully formed, but its facial features are already somewhat distinguishable.
+[charslot(slot="l",name="char_130_doberm_ex#1",focus="l")]
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Dobermann"]Is this the new one you've been working on over the past two months?
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]Come and take a closer look.
+[Dialog]
+[charslot(slot="l",name="char_130_doberm_ex#1",focus="l")]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[Delay(time=1.5)]
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]...?!
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="n")]
+The wrinkled face, the brow and the eyes, the tightly pursed corner of the mouth—it is a mirror image of the custodian.
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]Is this yourself?
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]Good eye.
+[charslot(slot="l",name="char_130_doberm_ex#1",focus="l")]
+[name="Dobermann"]Are you leaving then?
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]Leaving? Hah, for what? To feed myself to the Blackflow and the Hounds you speak of? To join the endless fighting?
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]Then why are you sculpting your own statue? Didn't you say they were for the people who left the mountains?
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]Yes, but you said great people should have statues, so I thought I would leave myself one.
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]You believe yourself to be a great person, then?
+[charslot]
+The old man does not answer, only reaching out to brush the scraps from 'his own' shoulder.
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="n")]
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]I've lived here for seventy years. I've seen war and plague, and a rain lasting four years, flooding half the valley.
+[name="Custodian"]My parents died in the cornfields. One of my two brothers left to become a miner and never returned.
+[name="Custodian"]The other went with those so-called 'Bolívarian Revolutionaries'. His body was left on the walls of a town at the foothills for three days.
+[name="Custodian"]I've waited long enough for all the guard beckbeasts to die, and for everything in the mountains to return to lonely silence.
+[name="Custodian"]But I alone lived.
+He turns around toward Dobermann.
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]In this cursed land of Bolívar, couldn't simply surviving be considered a great deed?
+[charslot(slot="l",name="char_130_doberm_ex#1",focus="l")]
+[name="Dobermann"]......
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]How many Bolívarian heroes did you manage to find across the centuries? Perfect heroes who never betrayed the cause, never betrayed the Bolívar you dream of?
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"](Hangs head)
+[Dialog]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]If no one fits your image of a great person...
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]Then why not use yourself?
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]Why not become one?
+[charslot(slot="l",name="char_130_doberm_ex#4",focus="l")]
+[name="Dobermann"](Frowns)
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]For instance—why not become the General you wished you could follow?
+The old man's tone is perfectly calm, as though he is talking about the weather.
+[Dialog]
+[charslot(slot="l",name="char_130_doberm_ex#4",focus="l")]
+Dobermann opens her mouth but makes no sound. It is as though her words are too heavy and stuck in her chest.
+When she finally manages to speak, her voice is low and hoarse—
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]I...
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]I tried. I thought I was getting closer to the answer when I followed those generals.
+[name="Dobermann"]But they always turned away whenever it seemed we were about to see the light. Compromise and betrayal—they always found the grandest excuses to push us all back into the swamp!
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]I couldn't change a thing. All I could do was watch.
+[charslot(slot="r",name="avg_npc_1254_1#1$1",focus="r")]
+[name="Custodian"]......
+[charslot(slot="l",name="char_130_doberm_ex#3",focus="l")]
+[name="Dobermann"]In the end, I learned how to compromise and betray too.
+The hand holding her hammer is trembling.
+[charslot(slot="l",name="char_130_doberm_ex#1",focus="l")]
+[name="Dobermann"]I climbed the ranks of the military, trying to keep my head above water despite the rising tides.
+[name="Dobermann"]I tried my best to defend my ideals and protect the lives of those around us. But in the end, I found I had only ever gotten further from the 'Bolívar' I sought.
+[charslot(slot="l",name="char_130_doberm_ex#4",focus="l")]
+[name="Dobermann"]How could I ever be a great person? That's not what a great person should be like—
+[Dialog]
+[charslot]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="That's not what a great person should be like.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+The old man is no longer looking at her. Wind blows through the monastery's broken corridors, the gray-white statues silent as the forest.
+[charslot(slot="m",name="char_130_doberm_ex#4",focus="n")]
+[name="Custodian"]What should a great person be like, then?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+Dobermann hangs her head.
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="n")]
+[name="Custodian"]Is it one of the faces you destroyed halfway through? The history you cannot clearly recall? Or maybe a person you do not believe can exist?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="n")]
+[name="Custodian"]What should your Bolívar look like?
+[Dialog]
+[PlaySound(key="$d_avg_stnecrve",volume=1)]
+[Delay(time=1.5)]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[Background(image="bg_snowconutryinside",screenadapt="coverall")]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+The cold moon rises above the window lattice, like a blunt knife that cuts the flesh, slowly but acutely.
+Dobermann tosses and turns on her bed, never finding a comfortable position.
+[name="Dobermann"](Closes eyes)
+She sees faces in the darkness. The faces of Janco and other generals, people she had looked up to, followed, and finally watched fall with her own eyes.
+[name="Dobermann"](Clenches teeth)
+All their faces are blurred.
+She reaches out, trying to draw silhouettes in the air.
+[Dialog]
+[Blocker(a=0.6, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[Subtitle(text="She cannot...", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="She cannot draw the shape of a great person.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="Perhaps one has never existed.", x=300, y=370, alignment="center", size=24, delay=0.04, width=700)]
+[Subtitle(text="The Bolívar you seek is a fantasy!", x=300, y=370, alignment="center", size=28, delay=0.04, width=700)]
+[Subtitle]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=0.5, block=true)]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[delay(time=1)]
+She sits up with a start and buries her face in her palms, her shoulders trembling.
+[Dialog]
+[PlaySound(key="$doorknockquite", volume=1)]
+[delay(time=1)]
+[name="Custodian"]Still awake?
+[name="Dobermann"]...Mhm.
+[name="Custodian"]Can I come in?
+After a moment's pause, Dobermann gets up and unlatches the door.
+[Dialog]
+[PlaySound(key="$dooropenquite", volume=1)]
+[delay(time=1)]
+[playMusic(intro="$drift_intro", key="$drift_loop", volume=0.6)]
+The old man is standing outside the door with an oil lamp, his shadow stretching long and thin like a newly ripe corn stalk.
+[name="Custodian"]I saw the light coming from your room. Can't sleep?
+[name="Dobermann"]Can't sleep.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="r",name="char_130_doberm_ex#1")]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",afrom=0, ato=1,duration=1.5)]
+[delay(time=2)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="l")]
+The old man steps into the room, lays his oil lamp on the table, and sits down by the wall.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Well, you're burning through the oil. Come hunting with me tomorrow. Lamp oil isn't free, you know.
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]Alright.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Still thinking about the statue?
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="r")]
+[name="Dobermann"]Yeah.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]If you can't find an answer, then just stop thinking about it.
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]But you're the one who told me to find an answer through sculpting.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]I did, but you haven't found it yet, have you? A single night won't make a difference.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+Dobermann looks down.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]I was just like you when I was your age, looking at the stone and trying to sculpt something different from my ancestors. But the more I thought, the harder it was to put hammer to stone.
+[name="Custodian"]Eventually, I figured it out. Why do we sculpt those who left instead of great people? It's because we don't know how to find one. So instead we sculpt everyone we've ever met.
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]...?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]We sculpt a hundred, a thousand, in the hopes that one of them might become a great person.
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="r")]
+[name="Dobermann"]Are you trying to console me?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Are you consoled?
+The old man looks up at the forest of stone outside the window.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Sculpt something. Leave some hope for yourself. You're not as bad as you think you are.
+[charslot]
+Sculpt something for yourself, powerless yet still fighting on.
+But she cannot say it.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="l")]
+[name="Custodian"]I know what you're thinking.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]......
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]You think you've already tried to fight for it, offering up both your sword and your life, but it was all in vain.
+[charslot(slot="r",name="char_130_doberm_ex#4",focus="r")]
+[name="Dobermann"]...Yes.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Are you happy with how things turned out?
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]No.
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Good.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="l",posfrom="0,0", posto="-100,0",duration=1.5,focus="l")]
+[delay(time=2)]
+[name="Custodian"]Then leave. You don't belong in these mountains.
+[charslot(slot="r",name="char_130_doberm_ex#1",focus="r")]
+[name="Dobermann"]...What?
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]It's time for you to leave. Leave these mountains, leave this land. Go to Iberia, or Leithanien, or Columbia...
+[name="Custodian"]Look beyond Bolívar. Maybe you'll find your idea of a great person somewhere else in these vast lands.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+[name="Dobermann"]But I—
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Former Aide"]But <i>my</i> Bolívar is here.
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",posfrom="0,0", posto="-100,0",duration=0)]
+[charslot(slot="r",name="char_130_doberm_ex#3")]
+[Background(image="bg_snowconutryinside",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",focus="l")]
+[name="Custodian"]Stay here, and all you'll ever do is stare at these rocks, never finding the answer. So you might as well step outside.
+[Dialog]
+[PlaySound(key="$dooropenquite", volume=1)]
+[charslot(slot="l",name="avg_npc_1254_1#1$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+[PlaySound(key="$d_avg_wind", loop=true,volume=1,channel="wind")]
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="n")]
+He opens the door, and the night breeze rushes in, carrying the dampness of the swamp and the distant murmurs of the valleys.
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="n")]
+[name="Custodian"]Come back when you've found it.
+[Dialog]
+[stopsound(channel="wind",fadetime=1.5)]
+[PlaySound(key="$doorclosequite", volume=1)]
+[delay(time=1)]
+[charslot(slot="r",name="char_130_doberm_ex#3",focus="r")]
+The door closes, and the footsteps leave.
+Dobermann sits in the dim light, unmoving.
+[Dialog]
+[PlaySound(key="$flashback", volume=0.8)]
+[Blocker(a=0, r=1, g=1, b=1, fadetime=0, block=true)]
+[Blocker(a=1, r=1, g=1, b=1, fadetime=1, block=true)]
+[charslot]
+[Background(image="bg_black",screenadapt="coverall")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=1, block=true)]
+[Delay(time=1)]
+[name="Dobermann"](Takes a deep breath)
+[Dialog]
+[charslot(slot="m",name="avg_npc_2300_1#1$1",bstart=0.2,bend=0.7,afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="m",name="avg_npc_2300_1#1$1",bstart=0.2,bend=0.7,focus="m")]
+'All of Bolívar will celebrate me when I return to this manor in triumph!'
+'He never looked back. Until today.'
+[Dialog]
+[charslot(slot="r",name="avg_npc_2300_1#1$1",posfrom="0,0", posto="-200,0",afrom=1, ato=0,duration=0)]
+[charslot(slot="r",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+[charslot(slot="r",name="avg_npc_2300_1#1$1",focus="n")]
+[charslot(slot="m",name="avg_npc_2300_1#1$1",bstart=0.2,bend=0.7,afrom=1, ato=0,duration=0)]
+She remembers that day.
+Janco was looking straight at her, beneath the banners of the True Bolívarians and the Coalition government.
+There was no guilt or anger in the general's eyes, just an eerie calmness.
+As though he had never made those proud proclamations about Bolívar.
+As though the nights they spent crossing the Rio Interior, the soldiers that died to the fangs of the Hounds, the names he had personally buried... as though none of those things had ever existed.
+[name="Dobermann"](Clenches dagger)
+[Dialog]
+[CameraShake(duration=0.3, xstrength=30, ystrength=30, vibrato=30, randomness=70, fadeout=true, block=false)]
+[PlaySound(key="$d_avg_piercechest",volume=1)]
+[Delay(time=1)]
+[charslot(slot="r",name="avg_npc_2300_1#5$1",focus="r")]
+Janco did not scream when her blade impaled him. He looked down at his chest, then slowly fell to the ground, like a broken corn stalk.
+—Until the very end.
+[Dialog]
+[charslot(slot="r",name="avg_npc_2300_1#4$1",focus="r")]
+[name="Janco"]<i>Chucha</i>! That Bolívar is a fantasy!
+[Dialog]
+[PlaySound(key="$bodyfalldown3",volume=1)]
+[charslot(slot="r",posfrom="-200,0", posto="-200,-150",afrom=1, ato=0,duration=1.5)]
+[Delay(time=2)]
+[charslot]
+[PlaySound(key="$d_avg_jump_water",volume=1)]
+[Delay(time=2)]
+[PlaySound(key="$d_avg_icecave_waterdrop",loop=true,volume=1,channel="water")]
+She had betrayed her general for the sake of her ideal Bolívar.
+She thought she would feel liberated. Anger, shame, frustration—something would find release in the clash of powerful emotions.
+But there was nothing.
+Only suffocation, the feeling of the river rising above her head.
+The endless river rises above her head.
+[Dialog]
+[stopsound(channel="water",fadetime=1.5)]
+[Delay(time=2.5)]
+[PlaySound(key="$d_avg_stonedagger_drop", volume=0.8)]
+[Delay(time=1)]
+Her dagger falls to the floor.
+The hammer falls to the floor.
+There is no hero for her here.
+[Dialog]
+[stopmusic(fadetime=2)]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[gridbg(imagegroup="47_g14_skyovercast_L1/47_g14_skyovercast_R1/47_g14_skyovercast_L2/47_g14_skyovercast_R2", solidwidth="1280/1280/1280/1280", solidheight="720/720/720/720",x=-640,fadetime=1)]
+[largebgtween(duration = 60,yFrom = 360, yTo = 720,block = false)]
+[Delay(time=2)]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[PlaySound(key="$d_avg_grass", volume=1)]
+[Delay(time=2)]
+[name="Dobermann"]...Hmm?
+As Dobermann opens her eyes, she sees a gray sky, the low-hanging fog clinging to the ridge line like an old army coat, bleached from overwashing.
+[name="Aging Beckbeast"](Makes a strange sound)
+[Dialog]
+[Blocker(a=1, r=0, g=0, b=0, fadetime=2, block=true)]
+[charslot]
+[gridbg]
+[Background(image="bg_wilderness_y",screenadapt="coverall")]
+[Delay(time=2)]
+[PlayMusic(intro="$newhope01_intro", key="$newhope01_loop", volume=0.6)]
+[charslot(slot="m",name="avg_npc_602_1#1$1")]
+[Blocker(a=0, r=0, g=0, b=0, fadetime=2, block=true)]
+[Delay(time=1)]
+The beckbeast crouches by her side, prodding her arm with its wet nose.
+[charslot(slot="m",name="avg_npc_602_1#1$1",focus="n")]
+[name="Dobermann"]A beckbeast? Here?
+[charslot(slot="m",name="avg_npc_602_1#1$1",focus="n")]
+[name="Dobermann"]...Where am I?
+[charslot]
+There is no monastery.
+No broken corridors or shattered steps, no creaking doors. She is lying in a field of weeds, her clothes and boots wet with dew.
+Statue after statue is standing in the wilderness.
+[name="Dobermann"]Statues? No—
+They have no faces. Wind and time are unkind sculptors.
+Only indistinct bumps and hollows remain, like faces that have been soaked too long in water, all their facial features washed away by the river.
+A gray-white forest of stone, silent in the morning mist.
+[Dialog]
+[PlaySound(key="$d_avg_clothmovement", volume=1)]
+[charslot(slot="m",name="char_130_doberm_ex#1",posfrom="0,-150", posto="0,0",afrom=0, ato=1,duration=1.5)]
+[Delay(time=2)]
+Dobermann stands up.
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]Is this... a hammer?
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="n")]
+It is indeed, but both ends rusty. The hammer is casually discarded on the ground.
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="n")]
+[name="???"]Boli—Old Boli! Where did you go?
+[charslot(slot="m",name="avg_npc_602_1#1$1",focus="m")]
+[name="Aging Beckbeast"](Joyous sounds)
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]Who's there?
+[Dialog]
+[charslot]
+[PlaySound(key="$rungeneral", volume=1,channel="2")]
+[charslot(slot="m",name="avg_npc_1254_1#1$1",afrom=0, ato=1,duration=1.5)]
+[stopsound(channel="2",fadetime=1.5)]
+[delay(time=2)]
+An old hunter runs towards her, huffing and panting as he picks up the aging beckbeast in his arms.
+Dobermann looks at his face.
+The usual Bolívarian traces of hardship are clear on his dark and rough face, with wrinkles by the corners of his eyes like dried riverbeds.
+But her eyes are fixed upon the old man's brow, on the face that seems so familiar.
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]You?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]Huh?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]...I'm sorry, I still haven't found it.
+[charslot]
+The hunter, still holding the beckbeast, looks at her blankly.
+[charslot(slot="m",name="char_130_doberm_ex#4",focus="m")]
+[name="Dobermann"]But you're right. I'll never be able to sculpt it just by staring at rocks.
+[charslot(slot="m",name="char_130_doberm_ex#2",focus="m")]
+[name="Dobermann"]That's why I'm going to leave this place. Leave Bolívar and try to find my idea of a great person in the lands beyond.
+[charslot]
+The hunter scratches his head.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]...Did the miasma in the mountains get to you?
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]What?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]I'm just a humble hunter. I've been tracking my old Boli ever since I found him missing in the morning... We've never met.
+[charslot]
+Lost for words, Dobermann turns back to look at the faceless statues.
+[charslot(slot="m",name="char_130_doberm_ex#1",focus="m")]
+[name="Dobermann"]Then these statues... this monastery...
+[charslot]
+The hunter follows her gaze and laughs. It is a rough laugh, like rock grating against rock.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]Monastery? How long ago are you talking about?
+[charslot]
+He approaches the closest weather-beaten 'statue' and pats it.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]When I was little, I wondered if it was some kind of art that might be worth money.
+[name="Mountain Folk"]But my grandpa said they were already using them for stone mills, trays, and walls by their generation.
+[name="Mountain Folk"]These are the only ones left. No one's touched them in ages. Who would bother, when there are only a few households left in these mountains?
+[charslot]
+She feels something sinking in her chest.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]There's one thing you got right, though.
+[charslot(slot="m",name="char_130_doberm_ex#3",focus="m")]
+[name="Dobermann"]...?
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]You should look outside of Bolívar.
+The old man turns around and walks into the morning mist, holding his beckbeast tightly in his arms.
+[charslot(slot="m",name="avg_npc_1254_1#1$1",focus="m")]
+[name="Mountain Folk"]Whatever a great person is... I haven't seen one here.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[charslot(slot="m",name="avg_npc_1254_1#1$1",afrom=1, ato=0,duration=1.5)]
+[delay(time=2)]
+His footsteps grow distant, and the beckbeast's cries sink into lonely silence.
+Dobermann stands alone in the faceless stone forest. The morning wind blows over the wilderness, brushing against her clothes.
+She bends down to pick up the ownerless hammer, the rust rubbing off on her palm.
+[Dialog]
+[PlaySound(key="$d_gen_walk_n",volume=1)]
+[delay(time=1)]
+Then she turns around and walks towards the northern end of the swamp.
+Look outside of Bolívar.
+[Dialog]
+[delay(time=1)]
+The mist still lingers, but a new dawn has come.
+[Dialog]
+[Delay(time=1)]
+[Blocker(a=1, r=0,g=0, b=0, fadetime=2, block=true)]
+[bgeffect]
+[stopmusic(fadetime=2)]
+[Image]
+[charslot]
