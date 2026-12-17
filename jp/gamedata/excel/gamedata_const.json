@@ -877,7 +877,7 @@
     "reMax": 100.0,
     "diamondToShdRate": 180,
     "requestSameFriendCD": 14400,
-    "baseMaxFriendNum": 90,
+    "baseMaxFriendNum": 115,
     "maxStarFriendNum": 5,
     "maxSquadAssistDisplayNum": 9,
     "friendStarEditTrackTs": 1770688800,
@@ -978,6 +978,8 @@
         "ro4.get": "<color=#28bfe5>{0}</color>",
         "ro5.lose": "<color=#FF6E6E>{0}</color>",
         "ro5.get": "<color=#28bfe5>{0}</color>",
+        "ro6.get": "<color=#38d0d4>{0}</color>",
+        "ro6.lose": "<color=#d13464>{0}</color>",
         "rc.title": "<color=#FFFFFF>{0}</color>",
         "rc.subtitle": "<color=#FFC90E>{0}</color>",
         "rc.em": "<color=#FF7F27>{0}</color>",
@@ -1073,6 +1075,7 @@
         "lv.pycitem": "<color=#D14631>{0}</color>",
         "lv.pyctx": "<color=#1B1B1B>{0}</color>",
         "lv.pycfs": "<color=#D14631>{0}</color>",
+        "arkodcact53side.lv": "<color=#2FA29B>{0}</color>",
         "vc.text": "<color=#898989>{0}</color>",
         "vc.endtime": "<color=#ff0327>{0}</color>",
         "firework.animal": "<color=#0098dc>{0}</color>",
@@ -1290,7 +1293,7 @@
         "ba.dt.element": {
             "termId": "ba.dt.element",
             "termName": "元素損傷",
-            "description": "以下のダメージ種類を含む：<$ba.dt.neural>神経損傷</>、<$ba.dt.erosion>侵蝕損傷</>、<$ba.dt.burning>灼熱損傷</>、<$ba.dt.apoptosis>壊死損傷</>"
+            "description": "以下のダメージ種類を含む：<$ba.dt.neural>神経損傷</>、<$ba.dt.erosion>侵蝕損傷</>、<$ba.dt.burning>灼熱損傷</>、<$ba.dt.apoptosis>壊死損傷</>、<$ba.dt.rampage>狂躁損傷</>"
         },
         "ba.overdrive": {
             "termId": "ba.overdrive",
@@ -1482,6 +1485,11 @@
             "termName": "術増幅",
             "description": "術の与ダメージが効果値分上昇（同名の状態は効果値が高いほうのみ適用）"
         },
+        "ba.triggereffect": {
+            "termId": "ba.triggereffect",
+            "termName": "連動効果",
+            "description": "敵/味方に付与され、発動条件を満たすと1回だけ効果を発揮する弱体/強化効果"
+        },
         "cc.bd_A_1": {
             "termId": "cc.bd_A_1",
             "termName": "念力",
@@ -1529,7 +1537,7 @@
         },
         "cc.bd_b1": {
             "termId": "cc.bd_b1",
-            "termName": "俗世の憂",
+            "termName": "俗世之憂",
             "description": "<$cc.bd_C><@cc.rem>巫術の結晶</></>と関連するスキルに影響する\n付与可能オペレーター：\nシー、リィン、チョンユエ、ウユウ、マルベリー"
         },
         "cc.bd_ash": {
@@ -1710,7 +1718,7 @@
         "cc.g.elite": {
             "termId": "cc.g.elite",
             "termName": "エリートオペレーター",
-            "description": "対象オペレーター：\nロスモンティス、ブレイズ、ロゴス、熾炎ブレイズ、レイディアン、マントラ"
+            "description": "対象オペレーター：\nロスモンティス、ブレイズ、ロゴス、熾炎ブレイズ、レイディアン、マントラ、メカニスト"
         },
         "cc.c.abyssal2_1": {
             "termId": "cc.c.abyssal2_1",
@@ -1750,7 +1758,7 @@
         "cc.t.strong2": {
             "termId": "cc.t.strong2",
             "termName": "特殊加算制限",
-            "description": "<$cc.t.snsant1><@cc.rem>天性の努力家α</></>、<$cc.t.snsant2><@cc.rem>天性の努力家β</></>が単体で有効になっている場合、効果は重複せず、本スキルの効果が優先的に適用される\n <$cc.t.snsant1><@cc.rem>天性の努力家α</></>、<$cc.t.snsant2><@cc.rem>天性の努力家β</></>の効果が他のスキルと重複して有効になっている場合、本スキルの効果が重複後の効果値に適用される"
+            "description": "<$cc.t.snsant1><@cc.rem>天性の努力家α</></>、<$cc.t.snsant2><@cc.rem>天性の努力家β</></>が単体で有効になっている場合、効果は重複せず、本スキルの効果が優先的に適用される\n<$cc.t.snsant1><@cc.rem>天性の努力家α</></>、<$cc.t.snsant2><@cc.rem>天性の努力家β</></>の効果が他のスキルと重複して有効になっている場合、本スキルの効果が重複後の効果値に適用される"
         },
         "cc.c.sui2_1": {
             "termId": "cc.c.sui2_1",
@@ -1889,13 +1897,13 @@
         }
     },
     "storyReviewUnlockItemLackTip": "事象の欠片の数が足りません。購買資格証ショップあるいはイベントショップで購入してください",
-    "dataVersion": "52.12.0",
-    "resPrefVersion": "74d0d0",
+    "dataVersion": "53.0.0",
+    "resPrefVersion": "75d0d0",
     "announceWebBusType": "ak_announcement",
     "videoPlayerWebBusType": "ak_video_player",
     "gachaLogBusType": "ak_gacha_log",
     "defaultMinMultipleBattleTimes": 1,
-    "defaultMaxMultipleBattleTimes": 6,
+    "defaultMaxMultipleBattleTimes": 10,
     "multipleActionOpen": true,
     "subProfessionDamageTypePairs": {
         "notchar1": "NONE",
@@ -1972,7 +1980,8 @@
         "counsellor": "PHYSICAL",
         "mercenary": "PHYSICAL",
         "skybreaker": "PHYSICAL",
-        "watchman": "HEAL"
+        "watchman": "HEAL",
+        "supportiveranger": "PHYSICAL"
     },
     "classicProtectChar": [
         "char_252_bibeak",
