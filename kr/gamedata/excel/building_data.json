@@ -15373,6 +15373,34 @@
                     "buffData": {}
                 }
             ]
+        },
+        "char_4230_mcnist": {
+            "charId": "char_4230_mcnist",
+            "maxManpower": 8640000,
+            "buffChar": [
+                {
+                    "buffData": [
+                        {
+                            "buffId": "manu_formula_spd[011]",
+                            "cond": {
+                                "phase": "PHASE_0",
+                                "level": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "buffData": [
+                        {
+                            "buffId": "manu_prod_cost_min[001]",
+                            "cond": {
+                                "phase": "PHASE_2",
+                                "level": 1
+                            }
+                        }
+                    ]
+                }
+            ]
         }
     },
     "buffs": {
@@ -18668,6 +18696,23 @@
                 "F_EXP"
             ]
         },
+        "manu_formula_spd[011]": {
+            "buffId": "manu_formula_spd[011]",
+            "buffName": "작전 지도 비디오",
+            "buffIcon": "manufacture",
+            "skillIcon": "bskill_man_exp2",
+            "sortId": 3811,
+            "buffColor": "#ffd800",
+            "textColor": "#333333",
+            "buffCategory": "OUTPUT",
+            "roomType": "MANUFACTURE",
+            "description": "제조소에 배치 시, <@cc.kw>작전기록</>류에 대한 생산력 <@cc.vup>+30%</>",
+            "efficiency": 30,
+            "targetGroupSortId": 2,
+            "targets": [
+                "F_EXP"
+            ]
+        },
         "manu_formula_spd[020]": {
             "buffId": "manu_formula_spd[020]",
             "buffName": "권술 지도 비디오",
@@ -19040,6 +19085,25 @@
             "targetGroupSortId": 2,
             "targets": [
                 "F_EXP"
+            ]
+        },
+        "manu_prod_cost_min[001]": {
+            "buffId": "manu_prod_cost_min[001]",
+            "buffName": "'늦잠 자버렸어'",
+            "buffIcon": "manufacture",
+            "skillIcon": "bskill_man_spd_mechanist",
+            "sortId": 3815,
+            "buffColor": "#ffd800",
+            "textColor": "#333333",
+            "buffCategory": "OUTPUT",
+            "roomType": "MANUFACTURE",
+            "description": "제조소에 배치 시, 단일 작업 시간이 <@cc.vup>12</>시간에 도달하면 생산력 <@cc.vup>+10%</>",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": [
+                "F_GOLD",
+                "F_EXP",
+                "F_DIAMOND"
             ]
         },
         "manu_formula_spd[200]": {
@@ -114567,6 +114631,38 @@
                 "enableRoomType": 4144,
                 "quantity": 0
             },
+            "furni_act68d4_docCake_01": {
+                "id": "furni_act68d4_docCake_01",
+                "sortId": 20013,
+                "name": "박사의 케이크 (1102 버전)",
+                "iconId": "furni_act68d4_docCake_01",
+                "interactType": "ANIMATOR",
+                "musicId": "",
+                "type": "INTERACT",
+                "subType": "NONE",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "",
+                "groupId": "",
+                "width": 6,
+                "depth": 4,
+                "height": 5,
+                "comfort": 300,
+                "usage": "숙소와 활동실, 응접실을 꾸며 분위기 수치를 높일 수 있다.",
+                "description": "1102년에 받은 생일 케이크. 레몬 크림 맛에, 신선한 레몬 조각과 하얀 꽃으로 장식되어 있다.\n무스와 워미의 지도와 아미야의 도움을 받은 Mon3tr는 마침내 크림 롤을 만들어 케이크 옆에 놓았다. 부디 당신이 모두의 마음을 맛볼 수 있기를 바라며.",
+                "obtainApproach": "이벤트 보상",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4144,
+                "quantity": 0
+            },
             "furni_act68d4_woodenHorse_01": {
                 "id": "furni_act68d4_woodenHorse_01",
                 "sortId": 20014,
@@ -114653,6 +114749,38 @@
                 "comfort": 300,
                 "usage": "숙소와 활동실, 응접실을 꾸며 분위기 수치를 높일 수 있다.",
                 "description": "로도스 아일랜드 재건 프로젝트의 3D 영상을 투영할 수 있는 소형 프로젝터.\n여전히 수많은 방해물과 난관이 남아 있지만, 적어도 우리는 가장 암울했던 시기를 함께 이겨냈다. 모든 것은 새롭게 시작될 것이다.",
+                "obtainApproach": "이벤트 보상",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4144,
+                "quantity": 0
+            },
+            "furni_act80d4_rabbitsLight_01": {
+                "id": "furni_act80d4_rabbitsLight_01",
+                "sortId": 20020,
+                "name": "바니바니 무드등",
+                "iconId": "furni_act80d4_rabbitsLight_01",
+                "interactType": "ANIMATOR",
+                "musicId": "",
+                "type": "INTERACT",
+                "subType": "NONE",
+                "location": "WALL",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "",
+                "groupId": "",
+                "width": 6,
+                "depth": 1,
+                "height": 5,
+                "comfort": 300,
+                "usage": "숙소와 활동실, 응접실을 꾸며 분위기 수치를 높일 수 있다.",
+                "description": "아미야의 생일을 축하하기 위해 특별히 제작된 벽걸이형 무드등으로, 토끼들과 밤하늘의 아름다운 풍경을 묘사하고 있다.\n구름 사이의 달, 꽃 아래의 토끼, 마음속의 소원. 가장 아름다운 모든 것이 부드러운 불빛 속에 녹아들어, 유일하고도 가장 소중한 그녀에게 바쳐진다.",
                 "obtainApproach": "이벤트 보상",
                 "processedProductId": "3401",
                 "processedProductCount": 0,

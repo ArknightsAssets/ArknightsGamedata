@@ -15373,6 +15373,34 @@
                     "buffData": {}
                 }
             ]
+        },
+        "char_4230_mcnist": {
+            "charId": "char_4230_mcnist",
+            "maxManpower": 8640000,
+            "buffChar": [
+                {
+                    "buffData": [
+                        {
+                            "buffId": "manu_formula_spd[011]",
+                            "cond": {
+                                "phase": "PHASE_0",
+                                "level": 1
+                            }
+                        }
+                    ]
+                },
+                {
+                    "buffData": [
+                        {
+                            "buffId": "manu_prod_cost_min[001]",
+                            "cond": {
+                                "phase": "PHASE_2",
+                                "level": 1
+                            }
+                        }
+                    ]
+                }
+            ]
         }
     },
     "buffs": {
@@ -18668,6 +18696,23 @@
                 "F_EXP"
             ]
         },
+        "manu_formula_spd[011]": {
+            "buffId": "manu_formula_spd[011]",
+            "buffName": "Combat Guidance Video",
+            "buffIcon": "manufacture",
+            "skillIcon": "bskill_man_exp2",
+            "sortId": 3811,
+            "buffColor": "#ffd800",
+            "textColor": "#333333",
+            "buffCategory": "OUTPUT",
+            "roomType": "MANUFACTURE",
+            "description": "When this Operator is assigned to a Factory, <@cc.kw>Battle Record</> formula related productivity <@cc.vup>+30%</>",
+            "efficiency": 30,
+            "targetGroupSortId": 2,
+            "targets": [
+                "F_EXP"
+            ]
+        },
         "manu_formula_spd[020]": {
             "buffId": "manu_formula_spd[020]",
             "buffName": "Boxing Guidance Video",
@@ -19040,6 +19085,25 @@
             "targetGroupSortId": 2,
             "targets": [
                 "F_EXP"
+            ]
+        },
+        "manu_prod_cost_min[001]": {
+            "buffId": "manu_prod_cost_min[001]",
+            "buffName": "'I overslept'",
+            "buffIcon": "manufacture",
+            "skillIcon": "bskill_man_spd_mechanist",
+            "sortId": 3815,
+            "buffColor": "#ffd800",
+            "textColor": "#333333",
+            "buffCategory": "OUTPUT",
+            "roomType": "MANUFACTURE",
+            "description": "When this Operator is assigned to a Factory, if a single work session reaches <@cc.vup>12</> hours, productivity <@cc.vup>+10%</>",
+            "efficiency": 0,
+            "targetGroupSortId": 0,
+            "targets": [
+                "F_GOLD",
+                "F_EXP",
+                "F_DIAMOND"
             ]
         },
         "manu_formula_spd[200]": {
@@ -114567,6 +114631,38 @@
                 "enableRoomType": 4144,
                 "quantity": 0
             },
+            "furni_act68d4_docCake_01": {
+                "id": "furni_act68d4_docCake_01",
+                "sortId": 20013,
+                "name": "Doctor's Cake (1102)",
+                "iconId": "furni_act68d4_docCake_01",
+                "interactType": "ANIMATOR",
+                "musicId": "",
+                "type": "INTERACT",
+                "subType": "NONE",
+                "location": "FLOOR",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "",
+                "groupId": "",
+                "width": 6,
+                "depth": 4,
+                "height": 5,
+                "comfort": 300,
+                "usage": "Can be used to decorate and increase Ambience in the Activity Room and Dormitory, or decorate the Reception Room.",
+                "description": "Lemon and cream birthday cake received in 1102, adorned with lemon slices and white flowers. With Mousse and Warmy's advice and Amiya's aid, Mon3tr has successfully made cream rolls, too. Enjoy this token from your operators.",
+                "obtainApproach": "Event Reward",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4144,
+                "quantity": 0
+            },
             "furni_act68d4_woodenHorse_01": {
                 "id": "furni_act68d4_woodenHorse_01",
                 "sortId": 20014,
@@ -114653,6 +114749,38 @@
                 "comfort": 300,
                 "usage": "Can be used to decorate and increase Ambience in the Activity Room and Dormitory, or decorate the Reception Room.",
                 "description": "A small projector that displays a 3D image of Rhodes Island's rebuilding project. Obstacles and difficulties remain, but at least we got through the darkest hour together, and a new beginning awaits everything.",
+                "obtainApproach": "Event Reward",
+                "processedProductId": "3401",
+                "processedProductCount": 0,
+                "processedByProductPercentage": 0,
+                "processedByProductGroup": {},
+                "canBeDestroy": false,
+                "isOnly": 1,
+                "enableRoomType": 4144,
+                "quantity": 0
+            },
+            "furni_act80d4_rabbitsLight_01": {
+                "id": "furni_act80d4_rabbitsLight_01",
+                "sortId": 20020,
+                "name": "Bunny Projection Lamp",
+                "iconId": "furni_act80d4_rabbitsLight_01",
+                "interactType": "ANIMATOR",
+                "musicId": "",
+                "type": "INTERACT",
+                "subType": "NONE",
+                "location": "WALL",
+                "category": "FURNITURE",
+                "validOnRotate": false,
+                "enableRotate": false,
+                "rarity": 2,
+                "themeId": "",
+                "groupId": "",
+                "width": 6,
+                "depth": 1,
+                "height": 5,
+                "comfort": 300,
+                "usage": "Can be used to decorate and increase Ambience in the Activity Room and Dormitory, or decorate the Reception Room.",
+                "description": "A wall-mounted projection lamp for Amiya's birthday, projecting bunnies beneath the night sky.\nMoonlit clouds, blossoms, and everyone's heartfelt wishes—all glowing softly for the one and only Amiya.",
                 "obtainApproach": "Event Reward",
                 "processedProductId": "3401",
                 "processedProductCount": 0,
